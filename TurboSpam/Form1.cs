@@ -1,4 +1,5 @@
 using Microsoft.VisualBasic;
+using System.Windows.Forms;
 using System.Timers;
 
 namespace TurboSpam
@@ -15,6 +16,7 @@ namespace TurboSpam
         public int rdmax = 10;
         public int rdmin = 1;
         private int ClickSDINI = 0;
+        private IDataObject lastClipboard = null;
         bool ignoreCheckEvent = false;
 
         public Form1()
@@ -67,6 +69,9 @@ namespace TurboSpam
                 checkBox2.Enabled = true;
                 radioButton1.Enabled = true;
                 radioButton2.Enabled = true;
+                if (lastClipboard != null) {
+                    Clipboard.SetDataObject(lastClipboard);
+                }
                 return;
 
             }
@@ -394,6 +399,7 @@ namespace TurboSpam
         }
         private void Starting()
         {
+            lastClipboard = Clipboard.GetDataObject();
             if (checkBox2.Checked == true)
             {
                 Random rnd = new Random();
