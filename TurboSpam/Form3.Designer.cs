@@ -61,7 +61,7 @@
             groupBox1.Size = new Size(231, 109);
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
-            groupBox1.Text = "沙雕刷屏器 Version 2.3";
+            groupBox1.Text = "TurboSpam";
             // 
             // label5
             // 

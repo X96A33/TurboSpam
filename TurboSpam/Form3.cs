@@ -37,7 +37,7 @@ namespace TurboSpam
 
         private void Form3_Load(object sender, EventArgs e)
         {
-            //groupBox1.Text = "TurboSpam Version " + Application.ProductVersion;
+            groupBox1.Text = "TurboSpam Version " + Application.ProductVersion;
         }
     }
 }
